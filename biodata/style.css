@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1a1a2e; 
+    color: #e0e0e0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #1f2739;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    width: 100%;
+    border: 2px solid #4a00e0;
+}
+
+h1, h2 {
+    color: #8e44ad;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    border-bottom: 2px solid #3c4f6f;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.profile-img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px auto;
+    border: 5px solid #8e44ad;
+}
+
+p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #3c4f6f;
+    text-align: left;
+}
+
+th {
+    background-color: #8e44ad;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.pengalaman {
+    list-style-type: '✨  ';
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #5dade2;
+}
